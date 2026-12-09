@@ -1,14 +1,17 @@
 {
   "client_id": "https://divankovonseo.github.io/idt-leonardo-oauth/client-metadata.json",
   "client_name": "IDT Leonardo CLI",
-  "client_uri": "https://github.com/DivankovOnseo/idt-leonardo-oauth",
   "redirect_uris": [
     "http://127.0.0.1:47731/callback",
     "http://127.0.0.1:47732/callback",
     "http://127.0.0.1:47733/callback"
   ],
-  "grant_types": ["authorization_code", "refresh_token"],
-  "response_types": ["code"],
-  "token_endpoint_auth_method": "none",
-  "scope": "mcp.generate mcp.assets offline_access"
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
 }
